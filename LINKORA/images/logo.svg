@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="linkoraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0077B5" />
+      <stop offset="100%" stop-color="#004182" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="url(#linkoraGrad)"/>
+  <path d="M28 72V42H38V72H28ZM33 38C29.6 38 27 35.3 27 32C27 28.7 29.6 26 33 26C36.4 26 39 28.7 39 32C39 35.3 36.4 38 33 38ZM46 72V42H56V46.2C57.5 43.6 60.8 41.3 65.5 41.3C74.5 41.3 77.2 47 77.2 55.2V72H67.2V56.5C67.2 52.8 66.2 50 62.5 50C59 50 57 52.5 57 56.5V72H46Z" fill="#FFFFFF"/>
+</svg>

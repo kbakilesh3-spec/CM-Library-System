@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINKORA – LinkedIn Personal Branding & Lead Management Platform</title>
+    <meta name="description" content="LINKORA Digital Studio helps founders, executives, and consultants build high-authority personal brands and generate high-converting inbound leads on LinkedIn.">
+    <meta name="keywords" content="LinkedIn Personal Branding, LinkedIn Lead Generation, Executive Ghostwriting, Profile Optimization, LINKORA Digital Studio">
+    
+    <!-- Favicon (SVG) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230066CC'/><text x='50%' y='68%' font-family='Arial, sans-serif' font-size='55' font-weight='900' fill='white' text-anchor='middle'>L</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="top-announcement">
+        <div class="container announcement-content">
+            <span class="badge-pill">⚡ Limited Slot</span>
+            <p>Get a comprehensive <strong>15-Point LinkedIn Diagnostic & Inbound Readiness Scorecard</strong> for just <strong>₹1</strong>.</p>
+            <a href="book-audit.html" class="announcement-link">Claim Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo" aria-label="LINKORA Home">
+                <div class="logo-icon">
+                    <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="36" height="36" rx="10" fill="url(#logo-gradient)" />
+                        <path d="M10 26V15H14V26H10ZM12 13.5C10.62 13.5 9.5 12.38 9.5 11C9.5 9.62 10.62 8.5 12 8.5C13.38 8.5 14.5 9.62 14.5 11C14.5 12.38 13.38 13.5 12 13.5ZM17 26V15H21V16.6C21.6 15.6 22.9 14.7 24.8 14.7C28.4 14.7 29.5 17 29.5 20.3V26H25.5V20.8C25.5 19.3 25.1 18.2 23.6 18.2C22.2 18.2 21.4 19.2 21.4 20.8V26H17Z" fill="white"/>
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#0077B5"/>
+                                <stop offset="1" stop-color="#00529B"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">LINKORA</span>
+                    <span class="logo-tag">STUDIO</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                    <li class="nav-item"><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navbar Actions -->
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-glow open-modal-btn" data-modal="auditModal">
+                    <span>Book Free Audit</span>
+                    <i class="fa-solid fa-bolt"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <div class="logo-text">
+                <span class="logo-title">LINKORA</span>
+            </div>
+            <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="drawer-list">
+            <li><a href="index.html" class="drawer-link active">Home</a></li>
+            <li><a href="about.html" class="drawer-link">About</a></li>
+            <li><a href="services.html" class="drawer-link">Services</a></li>
+            <li><a href="case-studies.html" class="drawer-link">Case Studies</a></li>
+            <li><a href="testimonials.html" class="drawer-link">Testimonials</a></li>
+            <li><a href="pricing.html" class="drawer-link">Pricing</a></li>
+            <li><a href="contact.html" class="drawer-link">Contact</a></li>
+        </ul>
+        <div class="drawer-cta">
+            <button class="btn btn-primary btn-block open-modal-btn" data-modal="auditModal">
+                Book Free Audit <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <div class="drawer-contact-info">
+                <p><i class="fa-solid fa-envelope"></i> hello@linkora.in</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            </div>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            
+            <div class="container hero-grid">
+                <div class="hero-content" data-reveal="fade-up">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>#1 LinkedIn Growth & Lead Engine</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Turn Your LinkedIn Into an <span class="gradient-text">Inbound Client Magnet</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        We help Founders, B2B Executives, and Consultants build high-authority personal brands, dominate industry conversations, and generate verified revenue-ready leads—without sending spam DMs.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <button class="btn btn-primary btn-lg btn-glow open-modal-btn" data-modal="auditModal">
+                            <span>Book Free 1:1 Profile Audit</span>
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                        </button>
+                        <a href="#case-studies" class="btn btn-outline btn-lg">
+                            <i class="fa-solid fa-play"></i>
+                            <span>Explore Case Studies</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-trust-proof">
+                        <div class="avatars-cluster">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Client Avatar 1">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Client Avatar 2">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&auto=format&fit=crop&q=80" alt="Client Avatar 3">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80" alt="Client Avatar 4">
+                            <div class="avatar-count">+250</div>
+                        </div>
+                        <div class="trust-text">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p><strong>4.9/5 Rating</strong> from Founders, VCs & Consultants</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual / Live Glassmorphism Card -->
+                <div class="hero-visual" data-reveal="fade-left">
+                    <div class="glass-dashboard-card">
+                        <!-- Card Header -->
+                        <div class="dash-header">
+                            <div class="profile-meta">
+                                <div class="dash-avatar-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&auto=format&fit=crop&q=80" alt="Arjun Kumar Profile" class="dash-avatar">
+                                    <span class="verified-badge"><i class="fa-solid fa-check"></i></span>
+                                </div>
+                                <div class="dash-info">
+                                    <h4>Arjun Kumar</h4>
+                                    <p>Founder & LinkedIn Growth Strategist</p>
+                                    <span class="badge-tag"><i class="fa-brands fa-linkedin"></i> Top Voice 2026</span>
+                                </div>
+                            </div>
+                            <span class="live-indicator"><span class="pulse-dot"></span> LIVE METRICS</span>
+                        </div>
+
+                        <!-- Card Analytics Chart Mock -->
+                        <div class="dash-chart-card">
+                            <div class="chart-stats-header">
+                                <div>
+                                    <span class="stat-small-label">90-Day Reach</span>
+                                    <h3 class="stat-big-val">1,248,600 <span class="trend-pill"><i class="fa-solid fa-arrow-trend-up"></i> +412%</span></h3>
+                                </div>
+                                <span class="chart-tag">Algorithmic Surge</span>
+                            </div>
+                            <!-- Mini Graphic Bars -->
+                            <div class="chart-bars">
+                                <div class="bar-col"><div class="bar-fill" style="height: 35%;"></div><span>M1</span></div>
+                                <div class="bar-col"><div class="bar-fill" style="height: 48%;"></div><span>M2</span></div>
+                                <div class="bar-col"><div class="bar-fill" style="height: 60%;"></div><span>M3</span></div>
+                                <div class="bar-col"><div class="bar-fill" style="height: 75%;"></div><span>M4</span></div>
+                                <div class="bar-col"><div class="bar-fill" style="height: 90%;"></div><span>M5</span></div>
+                                <div class="bar-col highlight"><div class="bar-fill" style="height: 100%;"></div><span>M6</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Inbound Lead Floating Cards -->
+                        <div class="floating-lead-card float-card-1">
+                            <div class="lead-icon success"><i class="fa-solid fa-envelope-open-text"></i></div>
+                            <div class="lead-details">
+                                <h5>New Inbound Discovery Call</h5>
+                                <p>Series-A SaaS CEO • $15k Deal Pipeline</p>
+                            </div>
+                            <span class="lead-time">2m ago</span>
+                        </div>
+
+                        <div class="floating-lead-card float-card-2">
+                            <div class="lead-icon blue"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="lead-details">
+                                <h5>Viral Thought Leadership Post</h5>
+                                <p>84,200 Views • 642 Reposts • 48 Inquiries</p>
+                            </div>
+                            <span class="badge-growth">+890%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Counter Section -->
+        <section class="stats-section" id="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box" data-reveal="fade-up" data-delay="100">
+                        <div class="stat-icon-wrapper">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-counter" data-target="10">0</span><span class="stat-suffix">M+</span>
+                        </div>
+                        <p class="stat-title">Organic Impressions</p>
+                        <p class="stat-sub">Generated for executive personal brands</p>
+                    </div>
+
+                    <div class="stat-box" data-reveal="fade-up" data-delay="200">
+                        <div class="stat-icon-wrapper">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-counter" data-target="500">0</span><span class="stat-suffix">+</span>
+                        </div>
+                        <p class="stat-title">Profiles Optimized</p>
+                        <p class="stat-sub">Turned into high-converting landing pages</p>
+                    </div>
+
+                    <div class="stat-box" data-reveal="fade-up" data-delay="300">
+                        <div class="stat-icon-wrapper">
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-counter" data-target="3.8" data-decimals="1">0</span><span class="stat-suffix">x</span>
+                        </div>
+                        <p class="stat-title">Inbound Lead Growth</p>
+                        <p class="stat-sub">Average multiplier in qualified sales calls</p>
+                    </div>
+
+                    <div class="stat-box" data-reveal="fade-up" data-delay="400">
+                        <div class="stat-icon-wrapper">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="stat-number-wrapper">
+                            <span class="stat-counter" data-target="98.4" data-decimals="1">0</span><span class="stat-suffix">%</span>
+                        </div>
+                        <p class="stat-title">Client Satisfaction</p>
+                        <p class="stat-sub">Retention rate across active studio retainers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Snippet Section -->
+        <section class="about-snippet-section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-wrapper" data-reveal="fade-right">
+                        <div class="about-image-card">
+                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&auto=format&fit=crop&q=80" alt="LINKORA Team & Strategy Meeting">
+                            <div class="experience-badge">
+                                <h3>6+</h3>
+                                <p>Years Mastering B2B Growth</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-content" data-reveal="fade-left">
+                        <div class="section-badge">ABOUT LINKORA DIGITAL STUDIO</div>
+                        <h2 class="section-title">Where Personal Branding Meets <span class="gradient-text">Predictable Revenue</span></h2>
+                        <p class="section-desc">
+                            LINKORA is a specialized LinkedIn Personal Branding & Lead Management Platform founded by <strong>Arjun Kumar</strong> in Coimbatore, Tamil Nadu. We bridge the gap between vanity metrics and real enterprise pipeline.
+                        </p>
+                        
+                        <div class="about-features-list">
+                            <div class="feature-item">
+                                <div class="check-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <div>
+                                    <h4>Founder-Led Authenticity</h4>
+                                    <p>We extract your unique insights, intellectual property, and war stories into magnetic thought leadership.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="check-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <div>
+                                    <h4>Algorithm-Optimized Lead Funnels</h4>
+                                    <p>Our custom funnel system converts profile visits directly into booked Calendly meetings.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="check-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <div>
+                                    <h4>Zero Spam, 100% Inbound Pull</h4>
+                                    <p>No robotic bulk InMails. We make your ideal clients seek you out as the undisputed domain authority.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="founder-quote-box">
+                            <p><em>"Your personal brand is your company's greatest organic leverage. When people trust the leader, they buy the solution."</em></p>
+                            <div class="founder-tag">
+                                <strong>Arjun Kumar</strong> — Founder & LinkedIn Growth Strategist, Coimbatore
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">OUR CORE CAPABILITIES</span>
+                    <h2 class="section-title">Comprehensive LinkedIn Growth <span class="gradient-text">Engine</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        End-to-end personal branding and lead management systems designed exclusively for high-performing founders, c-suite executives, and B2B leaders.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card" data-reveal="fade-up" data-delay="100">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-id-badge"></i>
+                        </div>
+                        <h3 class="service-card-title">360° Profile Optimization</h3>
+                        <p class="service-card-text">
+                            We transform your ordinary profile into a high-converting landing page with persuasive banners, hooks, featured sections, and clear call-to-actions.
+                        </p>
+                        <ul class="service-card-list">
+                            <li><i class="fa-solid fa-check"></i> Custom 3D Banner & Headline Hook</li>
+                            <li><i class="fa-solid fa-check"></i> Storytelling About Section</li>
+                            <li><i class="fa-solid fa-check"></i> Lead Magnet Feature Stacking</li>
+                        </ul>
+                        <a href="#audit-offer" class="service-card-link">Optimize My Profile <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card highlight-card" data-reveal="fade-up" data-delay="200">
+                        <div class="popular-tag">Most In Demand</div>
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <h3 class="service-card-title">Executive Ghostwriting</h3>
+                        <p class="service-card-text">
+                            World-class thought leadership content tailored to your unique voice. High-retention carousels, industry teardowns, and viral frameworks.
+                        </p>
+                        <ul class="service-card-list">
+                            <li><i class="fa-solid fa-check"></i> 12-16 Custom Content Assets/Month</li>
+                            <li><i class="fa-solid fa-check"></i> Data-Backed Carousels & Infographics</li>
+                            <li><i class="fa-solid fa-check"></i> Engagement & Comment Pod Strategy</li>
+                        </ul>
+                        <a href="#audit-offer" class="service-card-link">Explore Ghostwriting <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card" data-reveal="fade-up" data-delay="300">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-filter-circle-dollar"></i>
+                        </div>
+                        <h3 class="service-card-title">Inbound Lead Generation Funnel</h3>
+                        <p class="service-card-text">
+                            Turn viral engagement into booked sales discovery calls through frictionless lead magnets, DM nurture playbooks, and automated qualification.
+                        </p>
+                        <ul class="service-card-list">
+                            <li><i class="fa-solid fa-check"></i> High-Converting Lead Magnet Assets</li>
+                            <li><i class="fa-solid fa-check"></i> Organic DM Qualification Scripting</li>
+                            <li><i class="fa-solid fa-check"></i> Calendly & CRM Seamless Sync</li>
+                        </ul>
+                        <a href="#audit-offer" class="service-card-link">Build Lead Funnel <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card" data-reveal="fade-up" data-delay="100">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <h3 class="service-card-title">Authority & PR Positioning</h3>
+                        <p class="service-card-text">
+                            Position yourself alongside top-tier industry luminaries. We secure podcast invites, collaborative panels, and Top Voice badge roadmaps.
+                        </p>
+                        <ul class="service-card-list">
+                            <li><i class="fa-solid fa-check"></i> Top Voice Roadmap Execution</li>
+                            <li><i class="fa-solid fa-check"></i> Newsletter & Event Co-Hosting</li>
+                            <li><i class="fa-solid fa-check"></i> Collaborative Executive Interviews</li>
+                        </ul>
+                        <a href="#audit-offer" class="service-card-link">Position My Brand <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card" data-reveal="fade-up" data-delay="200">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <h3 class="service-card-title">Analytics & Retention Strategy</h3>
+                        <p class="service-card-text">
+                            Weekly data teardowns tracking impressions, profile view-to-lead ratios, top-performing hooks, and audience demographics.
+                        </p>
+                        <ul class="service-card-list">
+                            <li><i class="fa-solid fa-check"></i> Bi-Weekly Growth Reporting</li>
+                            <li><i class="fa-solid fa-check"></i> Topic Resonance Matrix</li>
+                            <li><i class="fa-solid fa-check"></i> Algorithmic Adaptation Updates</li>
+                        </ul>
+                        <a href="#audit-offer" class="service-card-link">View Analytics Suite <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card" data-reveal="fade-up" data-delay="300">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <h3 class="service-card-title">1:1 Executive Growth Advisory</h3>
+                        <p class="service-card-text">
+                            Direct bi-weekly advisory sessions with Founder Arjun Kumar to refine brand strategy, pitching, investor relations, and LinkedIn monetization.
+                        </p>
+                        <ul class="service-card-list">
+                            <li><i class="fa-solid fa-check"></i> Dedicated 1:1 Strategic Sessions</li>
+                            <li><i class="fa-solid fa-check"></i> Content Feedback & Polish</li>
+                            <li><i class="fa-solid fa-check"></i> Monetization Masterclass</li>
+                        </ul>
+                        <a href="#audit-offer" class="service-card-link">Book Advisory Call <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why LINKORA Section -->
+        <section class="why-section" id="why-us">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">THE LINKORA DIFFERENCE</span>
+                    <h2 class="section-title">Why Leading Founders Choose <span class="gradient-text">LINKORA</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        Traditional digital marketing agencies deliver vanity likes. LINKORA builds an undeniable industry reputation backed by revenue-ready pipelines.
+                    </p>
+                </div>
+
+                <div class="comparison-grid">
+                    <!-- Column 1: Traditional -->
+                    <div class="comparison-card traditional" data-reveal="fade-right">
+                        <div class="comp-header">
+                            <div class="comp-badge bad">Generic Agencies & DIY</div>
+                            <h3>Traditional Approach</h3>
+                            <p>Surface-level engagement without qualified pipeline.</p>
+                        </div>
+                        <ul class="comp-list">
+                            <li class="comp-bad"><i class="fa-solid fa-xmark"></i> Generic AI-generated fluff content with zero founder voice</li>
+                            <li class="comp-bad"><i class="fa-solid fa-xmark"></i> Cold spam direct messages that burn brand credibility</li>
+                            <li class="comp-bad"><i class="fa-solid fa-xmark"></i> Focus on vanity impressions that never turn into revenue</li>
+                            <li class="comp-bad"><i class="fa-solid fa-xmark"></i> 10+ hours wasted every week struggling with content ideation</li>
+                            <li class="comp-bad"><i class="fa-solid fa-xmark"></i> Inconsistent posting that triggers LinkedIn reach penalties</li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: LINKORA -->
+                    <div class="comparison-card linkora" data-reveal="fade-left">
+                        <div class="comp-header">
+                            <div class="comp-badge good"><i class="fa-solid fa-crown"></i> The LINKORA Standard</div>
+                            <h3>The LINKORA Growth Engine</h3>
+                            <p>Authority positioning engineered for high-ticket client acquisition.</p>
+                        </div>
+                        <ul class="comp-list">
+                            <li class="comp-good"><i class="fa-solid fa-check"></i> Deep narrative extraction capturing your unique executive insights</li>
+                            <li class="comp-good"><i class="fa-solid fa-check"></i> 100% Inbound pull—qualified buyers reach out directly to your inbox</li>
+                            <li class="comp-good"><i class="fa-solid fa-check"></i> Revenue-tied metrics: Booked discovery calls & inbound pipeline</li>
+                            <li class="comp-good"><i class="fa-solid fa-check"></i> Done-for-you execution requiring less than 45 mins of your time weekly</li>
+                            <li class="comp-good"><i class="fa-solid fa-check"></i> Algorithmic mastery with proven formatting, timing, and distribution</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 4 Pillars Grid -->
+                <div class="pillars-grid" data-reveal="fade-up">
+                    <div class="pillar-card">
+                        <div class="pillar-number">01</div>
+                        <h4>Deep Persona Blueprint</h4>
+                        <p>We dissect your ICP (Ideal Customer Profile) and craft content topics they cannot ignore.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-number">02</div>
+                        <h4>High-Retention Formats</h4>
+                        <p>Carousels, storytelling text, and visual breakdowns tailored for LinkedIn's 2026 algorithm.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-number">03</div>
+                        <h4>Frictionless Lead Capture</h4>
+                        <p>Lead magnet handshakes and smart DM workflows that convert visitors to pipeline.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-number">04</div>
+                        <h4>Predictable Scaling</h4>
+                        <p>Consistent weekly execution that turns your profile into an appreciating asset.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Section -->
+        <section class="case-studies-section" id="case-studies">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">PROVEN RESULTS</span>
+                    <h2 class="section-title">Real Transformations, <span class="gradient-text">Real Revenue</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        See how our personal branding and lead management systems created undeniable market authority for our clients.
+                    </p>
+                </div>
+
+                <div class="case-studies-grid">
+                    <!-- Case Study 1 -->
+                    <div class="case-card" data-reveal="fade-up" data-delay="100">
+                        <div class="case-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&auto=format&fit=crop&q=80" alt="Fintech Founder Case Study">
+                            <span class="case-tag">SaaS & Fintech</span>
+                        </div>
+                        <div class="case-body">
+                            <div class="case-metrics-badge">
+                                <span><i class="fa-solid fa-arrow-trend-up"></i> $240K Pipeline in 90 Days</span>
+                            </div>
+                            <h3 class="case-title">From 1,200 Followers to Category Leader in Enterprise Fintech</h3>
+                            <p class="case-desc">
+                                Re-engineered profile architecture, executed 3 weekly deep-dive industry carousels, and deployed an inbound compliance toolkit lead magnet.
+                            </p>
+                            <div class="case-stats-row">
+                                <div class="case-stat">
+                                    <h4>34.5K</h4>
+                                    <p>Target Followers</p>
+                                </div>
+                                <div class="case-stat">
+                                    <h4>3.4M</h4>
+                                    <p>Impressions</p>
+                                </div>
+                                <div class="case-stat">
+                                    <h4>58</h4>
+                                    <p>Enterprise Demos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case Study 2 -->
+                    <div class="case-card" data-reveal="fade-up" data-delay="200">
+                        <div class="case-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&auto=format&fit=crop&q=80" alt="B2B Management Consultant Case Study">
+                            <span class="case-tag">B2B Advisory</span>
+                        </div>
+                        <div class="case-body">
+                            <div class="case-metrics-badge">
+                                <span><i class="fa-solid fa-arrow-trend-up"></i> 4.2x Inbound Retainer Inquiries</span>
+                            </div>
+                            <h3 class="case-title">Transforming a Quiet Management Consultant Into a Top Industry Voice</h3>
+                            <p class="case-desc">
+                                Positioned client as the go-to authority on AI business transformation. Secured 4 keynote speaking invitations and a full retainer roster.
+                            </p>
+                            <div class="case-stats-row">
+                                <div class="case-stat">
+                                    <h4>+420%</h4>
+                                    <p>Profile Inquiries</p>
+                                </div>
+                                <div class="case-stat">
+                                    <h4>₹18L+</h4>
+                                    <p>New Closed Deals</p>
+                                </div>
+                                <div class="case-stat">
+                                    <h4>Top 1%</h4>
+                                    <p>SSI Industry Rank</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case Study 3 -->
+                    <div class="case-card" data-reveal="fade-up" data-delay="300">
+                        <div class="case-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&auto=format&fit=crop&q=80" alt="Tech Executive & Angel Investor Case Study">
+                            <span class="case-tag">Tech & Venture</span>
+                        </div>
+                        <div class="case-body">
+                            <div class="case-metrics-badge">
+                                <span><i class="fa-solid fa-arrow-trend-up"></i> 2.1M Organic Views Monthly</span>
+                            </div>
+                            <h3 class="case-title">Scaling Executive Influence for an AI Seed-Stage Angel Fund</h3>
+                            <p class="case-desc">
+                                Ghostwrote viral founder teardown essays and weekly newsletter breakdowns, attracting 120+ pre-seed pitch decks organically.
+                            </p>
+                            <div class="case-stats-row">
+                                <div class="case-stat">
+                                    <h4>52K+</h4>
+                                    <p>Executive Network</p>
+                                </div>
+                                <div class="case-stat">
+                                    <h4>14x</h4>
+                                    <p>Post Engagement</p>
+                                </div>
+                                <div class="case-stat">
+                                    <h4>120+</h4>
+                                    <p>Deal Flow Inbound</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">WHAT CLIENTS SAY</span>
+                    <h2 class="section-title">Trusted by Executives Across <span class="gradient-text">India & Globally</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        Here's what visionary founders and consultants have to say about working with Arjun Kumar and the LINKORA team.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card" data-reveal="fade-up" data-delay="100">
+                        <div class="testi-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testi-quote">
+                            "Before LINKORA, my LinkedIn profile sat dormant for months. Arjun and his team extracted my ideas effortlessly. Within 60 days, we closed two ₹5 Lakh consulting contracts purely from inbound InMails!"
+                        </p>
+                        <div class="testi-user">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Pooja Sundaram" class="testi-avatar">
+                            <div class="testi-user-info">
+                                <h4>Pooja Sundaram</h4>
+                                <p>Managing Director, Apex Advisory</p>
+                                <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Bengaluru, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card highlight-testi" data-reveal="fade-up" data-delay="200">
+                        <div class="testi-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testi-quote">
+                            "LINKORA is the gold standard for B2B personal branding. Their understanding of the LinkedIn algorithm combined with high-conviction ghostwriting took my reach from 5k to 250k impressions a month."
+                        </p>
+                        <div class="testi-user">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Karthik Ramanathan" class="testi-avatar">
+                            <div class="testi-user-info">
+                                <h4>Karthik Ramanathan</h4>
+                                <p>Co-Founder & CEO, ScaleFlow AI</p>
+                                <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Chennai, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card" data-reveal="fade-up" data-delay="300">
+                        <div class="testi-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testi-quote">
+                            "The ₹1 Profile Audit was the single highest ROI investment I've ever made. The scorecard pinpointed exact flaws in my headline and featured section. Upgrading to their full retainer was a no-brainer."
+                        </p>
+                        <div class="testi-user">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&auto=format&fit=crop&q=80" alt="Sneha Mukherjee" class="testi-avatar">
+                            <div class="testi-user-info">
+                                <h4>Sneha Mukherjee</h4>
+                                <p>HR Tech Strategist & Speaker</p>
+                                <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Mumbai, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Preview Section -->
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">TRANSPARENT VALUE</span>
+                    <h2 class="section-title">Growth Plans Tailored for Your <span class="gradient-text">Ambition</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        Choose the right engagement tier to accelerate your authority and lead pipeline.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Plan 1 -->
+                    <div class="pricing-card" data-reveal="fade-up" data-delay="100">
+                        <div class="plan-header">
+                            <h3>Profile Launchpad</h3>
+                            <p class="plan-desc">Perfect for professionals looking for a complete makeover.</p>
+                            <div class="plan-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">9,999</span>
+                                <span class="period">/ one-time</span>
+                            </div>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Complete 360° Profile Makeover</li>
+                            <li><i class="fa-solid fa-check"></i> Custom 3D Header Graphic & Avatar</li>
+                            <li><i class="fa-solid fa-check"></i> High-Converting About Storytelling</li>
+                            <li><i class="fa-solid fa-check"></i> Featured Section Lead Funnel</li>
+                            <li><i class="fa-solid fa-check"></i> 5 Starter Content Templates</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block open-modal-btn" data-modal="auditModal">Get Started</button>
+                    </div>
+
+                    <!-- Plan 2 -->
+                    <div class="pricing-card featured-pricing" data-reveal="fade-up" data-delay="200">
+                        <div class="popular-plan-badge">Most Popular</div>
+                        <div class="plan-header">
+                            <h3>Authority Retainer</h3>
+                            <p class="plan-desc">For founders seeking consistent thought leadership & leads.</p>
+                            <div class="plan-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">29,999</span>
+                                <span class="period">/ month</span>
+                            </div>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Full Profile Makeover & Maintenance</li>
+                            <li><i class="fa-solid fa-check"></i> <strong>12 Custom Posts + Carousels/Month</strong></li>
+                            <li><i class="fa-solid fa-check"></i> Inbound Lead Magnet & DM Scripting</li>
+                            <li><i class="fa-solid fa-check"></i> Active Engagement & Pod Strategy</li>
+                            <li><i class="fa-solid fa-check"></i> Bi-Weekly Growth & Analytics Call</li>
+                            <li><i class="fa-solid fa-check"></i> Dedicated Account Strategist</li>
+                        </ul>
+                        <button class="btn btn-primary btn-glow btn-block open-modal-btn" data-modal="auditModal">Start Retainer</button>
+                    </div>
+
+                    <!-- Plan 3 -->
+                    <div class="pricing-card" data-reveal="fade-up" data-delay="300">
+                        <div class="plan-header">
+                            <h3>Executive Enterprise</h3>
+                            <p class="plan-desc">Comprehensive leadership positioning & bespoke PR.</p>
+                            <div class="plan-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">59,999</span>
+                                <span class="period">/ month</span>
+                            </div>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fa-solid fa-check"></i> Everything in Authority Retainer</li>
+                            <li><i class="fa-solid fa-check"></i> <strong>20 High-Impact Posts & Visuals</strong></li>
+                            <li><i class="fa-solid fa-check"></i> Top Voice & PR Media Outreach</li>
+                            <li><i class="fa-solid fa-check"></i> Multi-Executive Team Alignment</li>
+                            <li><i class="fa-solid fa-check"></i> Priority 24/7 WhatsApp Channel</li>
+                            <li><i class="fa-solid fa-check"></i> 1:1 Advisory with Arjun Kumar</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block open-modal-btn" data-modal="auditModal">Contact Enterprise</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ₹1 Audit Special Offer Section -->
+        <section class="audit-offer-section" id="audit-offer">
+            <div class="container">
+                <div class="audit-offer-card" data-reveal="zoom-in">
+                    <div class="audit-badge-pill">🔥 Special Diagnostic Offer</div>
+                    <div class="audit-grid-content">
+                        <div class="audit-left">
+                            <h2 class="audit-title">Get Your Complete 15-Point LinkedIn Profile Diagnostic For Just <span class="price-highlight">₹1</span></h2>
+                            <p class="audit-sub">
+                                Stop guessing why your profile isn't generating inbound opportunities. Get a personalized teardown revealing exactly what's holding you back from high-ticket clients.
+                            </p>
+
+                            <div class="audit-checklist">
+                                <div class="audit-check-item">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Headline & Value Hook Rating</span>
+                                </div>
+                                <div class="audit-check-item">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Banner & Visual Conversion Analysis</span>
+                                </div>
+                                <div class="audit-check-item">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>About Section Storytelling Audit</span>
+                                </div>
+                                <div class="audit-check-item">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>Inbound Lead Funnel Friction Score</span>
+                                </div>
+                                <div class="audit-check-item">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <span>3 High-Impact Action Steps for 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="audit-right">
+                            <div class="audit-form-box">
+                                <h3>Claim ₹1 Diagnostic</h3>
+                                <p>Delivered to your email within 24 hours.</p>
+
+                                <form id="auditQuickForm" class="quick-audit-form">
+                                    <div class="form-group">
+                                        <label for="auditName">Full Name</label>
+                                        <input type="text" id="auditName" placeholder="e.g. Ramesh Patel" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="auditEmail">Work Email</label>
+                                        <input type="email" id="auditEmail" placeholder="ramesh@company.com" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="auditUrl">LinkedIn Profile URL</label>
+                                        <input type="url" id="auditUrl" placeholder="https://linkedin.com/in/yourprofile" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-block btn-glow">
+                                        <span>Claim ₹1 Audit Report</span>
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                    </button>
+                                    <p class="form-guarantee"><i class="fa-solid fa-lock"></i> 100% Privacy. No Spam Guarantee.</p>
+                                </form>
+                                <div id="auditSuccessMsg" class="form-success-alert" style="display: none;">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    <h4>Audit Request Received!</h4>
+                                    <p>Founder Arjun Kumar will review your profile and email your 15-Point Scorecard within 24 hours.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info" data-reveal="fade-right">
+                        <span class="section-badge">GET IN TOUCH</span>
+                        <h2 class="section-title">Let's Discuss Your <span class="gradient-text">LinkedIn Growth</span></h2>
+                        <p class="section-desc">
+                            Have questions about our ghostwriting retainers, profile makeovers, or executive advisory? Drop us a message or schedule a direct discovery session.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="c-icon"><i class="fa-solid fa-building"></i></div>
+                                <div>
+                                    <h5>Company</h5>
+                                    <p>LINKORA Digital Studio</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="c-icon"><i class="fa-solid fa-user-tie"></i></div>
+                                <div>
+                                    <h5>Founder & Lead Strategist</h5>
+                                    <p>Arjun Kumar</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h5>Studio Location</h5>
+                                    <p>Coimbatore, Tamil Nadu, India</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h5>Email Inquiries</h5>
+                                    <a href="mailto:hello@linkora.in">hello@linkora.in</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h5>Direct Phone</h5>
+                                    <a href="tel:+919876543210">+91 98765 43210</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container" data-reveal="fade-left">
+                        <div class="contact-form-box">
+                            <h3>Send Us a Message</h3>
+                            <p>Fill out the form below and our team will get back within 4 hours.</p>
+
+                            <form id="contactForm" class="site-contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="cName">Your Name *</label>
+                                        <input type="text" id="cName" placeholder="Arjun Nair" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cEmail">Email Address *</label>
+                                        <input type="email" id="cEmail" placeholder="arjun@growth.io" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="cPhone">Phone Number</label>
+                                        <input type="tel" id="cPhone" placeholder="+91 98765 00000">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cService">Interested Service</label>
+                                        <select id="cService">
+                                            <option value="profile-makeover">360° Profile Makeover</option>
+                                            <option value="retainer" selected>Authority Retainer (Ghostwriting)</option>
+                                            <option value="lead-funnel">Inbound Lead Generation Funnel</option>
+                                            <option value="advisory">1:1 Executive Advisory</option>
+                                            <option value="custom">Custom Enterprise Solution</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cLinkedin">LinkedIn Profile URL</label>
+                                    <input type="url" id="cLinkedin" placeholder="https://linkedin.com/in/username">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cMessage">How Can We Help You? *</label>
+                                    <textarea id="cMessage" rows="4" placeholder="Tell us about your current followers, target audience, and 6-month goals..." required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-lg btn-block btn-glow">
+                                    <span>Send Message</span>
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </form>
+
+                            <div id="contactSuccessMsg" class="form-success-alert" style="display: none;">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <h4>Message Sent Successfully!</h4>
+                                <p>Thank you for reaching out. We will contact you at your provided email shortly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final High-Converting CTA Banner -->
+        <section class="final-cta-section">
+            <div class="container">
+                <div class="final-cta-card" data-reveal="fade-up">
+                    <div class="final-cta-glow"></div>
+                    <div class="final-cta-content">
+                        <span class="badge-pill">🚀 Ready to Dominate LinkedIn?</span>
+                        <h2 class="final-cta-title">Build Your Brand. Grow Your Influence.</h2>
+                        <p class="final-cta-desc">
+                            Join 250+ founders, executives, and consultants who turn attention into high-ticket clients every single week.
+                        </p>
+                        <div class="final-cta-buttons">
+                            <button class="btn btn-primary btn-lg btn-glow open-modal-btn" data-modal="auditModal">
+                                <span>Book Free 1:1 Profile Audit</span>
+                                <i class="fa-solid fa-bolt"></i>
+                            </button>
+                            <a href="tel:+919876543210" class="btn btn-outline btn-lg">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>Call: +91 98765 43210</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-top-grid">
+                <!-- Brand Column -->
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="36" height="36" rx="10" fill="#0077B5"/>
+                                <path d="M10 26V15H14V26H10ZM12 13.5C10.62 13.5 9.5 12.38 9.5 11C9.5 9.62 10.62 8.5 12 8.5C13.38 8.5 14.5 9.62 14.5 11C14.5 12.38 13.38 13.5 12 13.5ZM17 26V15H21V16.6C21.6 15.6 22.9 14.7 24.8 14.7C28.4 14.7 29.5 17 29.5 20.3V26H25.5V20.8C25.5 19.3 25.1 18.2 23.6 18.2C22.2 18.2 21.4 19.2 21.4 20.8V26H17Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">LINKORA</span>
+                            <span class="logo-tag">STUDIO</span>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">
+                        <strong>Build Your Brand. Grow Your Influence.</strong>
+                    </p>
+                    <p class="footer-about">
+                        Premium LinkedIn Personal Branding & Inbound Lead Management Platform engineered for Founders, Executives, and B2B Consultants.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Studio</a></li>
+                        <li><a href="services.html">Services Suite</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="testimonials.html">Client Reviews</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Column -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Profile Optimization</a></li>
+                        <li><a href="services.html">Content Strategy</a></li>
+                        <li><a href="services.html">Executive Ghostwriting</a></li>
+                        <li><a href="services.html">Complete Management</a></li>
+                        <li><a href="book-audit.html">₹1 Diagnostic Scorecard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Founder Column -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Studio HQ</h4>
+                    <div class="footer-contact-info">
+                        <p><strong>LINKORA Digital Studio</strong></p>
+                        <p><i class="fa-solid fa-user-astronaut"></i> <strong>Founder:</strong> Arjun Kumar</p>
+                        <p><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamil Nadu, India</p>
+                        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:hello@linkora.in">hello@linkora.in</a></p>
+                        <p><i class="fa-solid fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 LINKORA Digital Studio. All rights reserved. (Demo College Mini Project).</p>
+                <div class="footer-bottom-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#terms">Terms of Service</a>
+                    <span>•</span>
+                    <a href="#cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Book Free Audit Modal -->
+    <div class="modal-overlay" id="auditModal">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <span class="badge-pill">🎯 100% Free Strategy Session</span>
+                <h3 class="modal-title">Book Your 1:1 LinkedIn Growth Audit</h3>
+                <p class="modal-subtitle">Direct 30-minute session with Founder Arjun Kumar to evaluate your profile & inbound readiness.</p>
+            </div>
+            <form id="modalAuditForm" class="modal-form">
+                <div class="form-group">
+                    <label for="mName">Your Full Name *</label>
+                    <input type="text" id="mName" placeholder="e.g. Vikram Sharma" required>
+                </div>
+                <div class="form-group">
+                    <label for="mEmail">Business Email *</label>
+                    <input type="email" id="mEmail" placeholder="vikram@startup.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mProfile">LinkedIn Profile URL *</label>
+                    <input type="url" id="mProfile" placeholder="https://linkedin.com/in/vikramsharma" required>
+                </div>
+                <div class="form-group">
+                    <label for="mGoal">Primary Growth Goal</label>
+                    <select id="mGoal">
+                        <option value="leads">Generate High-Ticket B2B Inbound Leads</option>
+                        <option value="branding">Build Executive Thought Leadership & Authority</option>
+                        <option value="investors">Attract Investors & Strategic Partners</option>
+                        <option value="makeover">Complete Profile Overhaul & Launch</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg btn-block btn-glow">
+                    <span>Confirm Free Audit Booking</span>
+                    <i class="fa-solid fa-calendar-check"></i>
+                </button>
+            </form>
+            <div id="modalSuccess" class="form-success-alert" style="display: none;">
+                <i class="fa-solid fa-circle-check"></i>
+                <h4>Audit Booked Successfully!</h4>
+                <p>We've sent calendar invites & preparation details to your email.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

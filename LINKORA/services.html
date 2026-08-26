@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services – LINKORA | Everything You Need To Build Your LinkedIn Presence</title>
+    <meta name="description" content="Explore LINKORA's comprehensive LinkedIn growth services: 360° Profile Optimization, Content Strategy, Executive Ghostwriting, and Complete Account Management.">
+    <meta name="keywords" content="LinkedIn Services, Profile Optimization, LinkedIn Ghostwriting, B2B Content Strategy, LinkedIn Management, LINKORA Digital Studio">
+    
+    <!-- Favicon (SVG) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230066CC'/><text x='50%' y='68%' font-family='Arial, sans-serif' font-size='55' font-weight='900' fill='white' text-anchor='middle'>L</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="top-announcement">
+        <div class="container announcement-content">
+            <span class="badge-pill">⚡ Limited Slot</span>
+            <p>Get a comprehensive <strong>15-Point LinkedIn Diagnostic & Inbound Readiness Scorecard</strong> for just <strong>₹1</strong>.</p>
+            <a href="book-audit.html" class="announcement-link">Claim Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="brand-logo" aria-label="LINKORA Home">
+                <div class="logo-icon">
+                    <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="36" height="36" rx="10" fill="url(#logo-gradient)" />
+                        <path d="M10 26V15H14V26H10ZM12 13.5C10.62 13.5 9.5 12.38 9.5 11C9.5 9.62 10.62 8.5 12 8.5C13.38 8.5 14.5 9.62 14.5 11C14.5 12.38 13.38 13.5 12 13.5ZM17 26V15H21V16.6C21.6 15.6 22.9 14.7 24.8 14.7C28.4 14.7 29.5 17 29.5 20.3V26H25.5V20.8C25.5 19.3 25.1 18.2 23.6 18.2C22.2 18.2 21.4 19.2 21.4 20.8V26H17Z" fill="white"/>
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#0077B5"/>
+                                <stop offset="1" stop-color="#00529B"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">LINKORA</span>
+                    <span class="logo-tag">STUDIO</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                    <li class="nav-item"><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                    <li class="nav-item"><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navbar Actions -->
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-glow open-modal-btn" data-modal="auditModal">
+                    <span>Book Free Audit</span>
+                    <i class="fa-solid fa-bolt"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <div class="logo-text">
+                <span class="logo-title">LINKORA</span>
+            </div>
+            <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="drawer-list">
+            <li><a href="index.html" class="drawer-link">Home</a></li>
+            <li><a href="about.html" class="drawer-link">About</a></li>
+            <li><a href="services.html" class="drawer-link active">Services</a></li>
+            <li><a href="case-studies.html" class="drawer-link">Case Studies</a></li>
+            <li><a href="testimonials.html" class="drawer-link">Testimonials</a></li>
+            <li><a href="pricing.html" class="drawer-link">Pricing</a></li>
+            <li><a href="contact.html" class="drawer-link">Contact</a></li>
+        </ul>
+        <div class="drawer-cta">
+            <button class="btn btn-primary btn-block open-modal-btn" data-modal="auditModal">
+                Book Free Audit <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <div class="drawer-contact-info">
+                <p><i class="fa-solid fa-envelope"></i> hello@linkora.in</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            </div>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section page-hero" id="services-hero">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            
+            <div class="container page-hero-content" data-reveal="fade-up">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>OUR SERVICES</span>
+                </div>
+                <h1 class="hero-title">
+                    Everything You Need To Build Your <span class="gradient-text">LinkedIn Presence</span>
+                </h1>
+                <p class="hero-subtitle max-w-2xl mx-auto">
+                    From profile optimization to complete LinkedIn management, LINKORA provides practical systems to help professionals build authority, increase visibility and generate opportunities.
+                </p>
+                <div class="hero-cta-group">
+                    <button class="btn btn-primary btn-lg btn-glow open-modal-btn" data-modal="auditModal">
+                        <span>Get Free Profile Audit</span>
+                        <i class="fa-solid fa-bolt"></i>
+                    </button>
+                    <a href="#services-list" class="btn btn-outline btn-lg">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>View Pricing</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services 4-Card Section -->
+        <section class="services-catalog-section" id="services-list">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">SOLUTIONS & PACKAGES</span>
+                    <h2 class="section-title">Designed for Every Stage of <span class="gradient-text">Growth</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        Choose the standalone solution or full-stack retainer that fits your current goals.
+                    </p>
+                </div>
+
+                <div class="services-catalog-grid">
+                    <!-- Service 01 -->
+                    <div class="catalog-card" data-reveal="fade-up" data-delay="100">
+                        <span class="service-num">SERVICE 01</span>
+                        <h3 class="catalog-title">LinkedIn Profile Optimization</h3>
+                        <div class="catalog-price">
+                            ₹999 <span>/ one-time</span>
+                        </div>
+                        <ul class="catalog-features">
+                            <li><i class="fa-solid fa-check"></i> Profile headline optimization</li>
+                            <li><i class="fa-solid fa-check"></i> About section optimization</li>
+                            <li><i class="fa-solid fa-check"></i> Profile positioning</li>
+                            <li><i class="fa-solid fa-check"></i> Featured section optimization</li>
+                            <li><i class="fa-solid fa-check"></i> Profile visibility recommendations</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block open-modal-btn" data-modal="auditModal">Get Started</button>
+                    </div>
+
+                    <!-- Service 02 -->
+                    <div class="catalog-card" data-reveal="fade-up" data-delay="200">
+                        <span class="service-num">SERVICE 02</span>
+                        <h3 class="catalog-title">Content Strategy</h3>
+                        <div class="catalog-price">
+                            ₹2,999 <span>/ month</span>
+                        </div>
+                        <ul class="catalog-features">
+                            <li><i class="fa-solid fa-check"></i> Content pillars</li>
+                            <li><i class="fa-solid fa-check"></i> Monthly content calendar</li>
+                            <li><i class="fa-solid fa-check"></i> Post ideas</li>
+                            <li><i class="fa-solid fa-check"></i> Content positioning</li>
+                            <li><i class="fa-solid fa-check"></i> Performance tracking</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block open-modal-btn" data-modal="auditModal">Choose Strategy</button>
+                    </div>
+
+                    <!-- Service 03 -->
+                    <div class="catalog-card" data-reveal="fade-up" data-delay="300">
+                        <span class="service-num">SERVICE 03</span>
+                        <h3 class="catalog-title">LinkedIn Ghostwriting</h3>
+                        <div class="catalog-price">
+                            ₹6,999 <span>/ month</span>
+                        </div>
+                        <ul class="catalog-features">
+                            <li><i class="fa-solid fa-check"></i> Weekly LinkedIn posts</li>
+                            <li><i class="fa-solid fa-check"></i> Personal brand voice</li>
+                            <li><i class="fa-solid fa-check"></i> Hook and storytelling strategy</li>
+                            <li><i class="fa-solid fa-check"></i> Content editing</li>
+                            <li><i class="fa-solid fa-check"></i> Performance optimization</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block open-modal-btn" data-modal="auditModal">Start Ghostwriting</button>
+                    </div>
+
+                    <!-- Service 04 (Complete Solution) -->
+                    <div class="catalog-card complete-solution" data-reveal="fade-up" data-delay="400">
+                        <div class="complete-solution-tag"><i class="fa-solid fa-crown"></i> COMPLETE SOLUTION</div>
+                        <span class="service-num">SERVICE 04</span>
+                        <h3 class="catalog-title">Complete LinkedIn Management</h3>
+                        <div class="catalog-price">
+                            ₹12,999 <span>/ month</span>
+                        </div>
+                        <ul class="catalog-features">
+                            <li><i class="fa-solid fa-check"></i> Profile optimization</li>
+                            <li><i class="fa-solid fa-check"></i> Content strategy</li>
+                            <li><i class="fa-solid fa-check"></i> Ghostwriting</li>
+                            <li><i class="fa-solid fa-check"></i> Content publishing</li>
+                            <li><i class="fa-solid fa-check"></i> Analytics</li>
+                            <li><i class="fa-solid fa-check"></i> Monthly growth reports</li>
+                        </ul>
+                        <button class="btn btn-primary btn-glow btn-block open-modal-btn" data-modal="auditModal">Get Complete Suite</button>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 14px;">
+                    <span class="disclaimer-tag">* All pricing information represents fictional demo data for college project demonstration.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works-section" id="how-it-works">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">OUR PROCESS</span>
+                    <h2 class="section-title">How LINKORA <span class="gradient-text">Works</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        A seamless, 4-step framework from initial onboarding to consistent audience expansion.
+                    </p>
+                </div>
+
+                <div class="steps-grid">
+                    <!-- Step 01 -->
+                    <div class="step-card" data-reveal="fade-up" data-delay="100">
+                        <div class="step-number">01</div>
+                        <h3>Discover</h3>
+                        <p>"Understand your expertise, audience and goals."</p>
+                    </div>
+
+                    <!-- Step 02 -->
+                    <div class="step-card" data-reveal="fade-up" data-delay="200">
+                        <div class="step-number">02</div>
+                        <h3>Strategize</h3>
+                        <p>"Create a personalized LinkedIn growth strategy."</p>
+                    </div>
+
+                    <!-- Step 03 -->
+                    <div class="step-card" data-reveal="fade-up" data-delay="300">
+                        <div class="step-number">03</div>
+                        <h3>Execute</h3>
+                        <p>"Optimize your profile and consistently create content."</p>
+                    </div>
+
+                    <!-- Step 04 -->
+                    <div class="step-card" data-reveal="fade-up" data-delay="400">
+                        <div class="step-number">04</div>
+                        <h3>Grow</h3>
+                        <p>"Measure results and continuously improve the strategy."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Our Services Work Section -->
+        <section class="why-services-section" id="why-services">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">THE ADVANTAGE</span>
+                    <h2 class="section-title">Why Our Services <span class="gradient-text">Work</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        Built for long-term reputation and commercial outcomes rather than vanity clicks.
+                    </p>
+                </div>
+
+                <div class="benefits-grid">
+                    <!-- Benefit 1 -->
+                    <div class="benefit-card" data-reveal="fade-up" data-delay="100">
+                        <div class="benefit-icon"><i class="fa-solid fa-sliders"></i></div>
+                        <h3>Personalized Strategy</h3>
+                        <p>"Your strategy is built around your expertise and audience."</p>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="benefit-card" data-reveal="fade-up" data-delay="200">
+                        <div class="benefit-icon"><i class="fa-solid fa-repeat"></i></div>
+                        <h3>Consistent Execution</h3>
+                        <p>"Build visibility through consistent and valuable content."</p>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="benefit-card" data-reveal="fade-up" data-delay="300">
+                        <div class="benefit-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                        <h3>Data Driven Decisions</h3>
+                        <p>"Use performance data to improve your content and positioning."</p>
+                    </div>
+
+                    <!-- Benefit 4 -->
+                    <div class="benefit-card" data-reveal="fade-up" data-delay="400">
+                        <div class="benefit-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3>Business Focused</h3>
+                        <p>"Turn visibility into meaningful professional opportunities."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Free Audit CTA Banner -->
+        <section class="audit-offer-section" id="not-sure">
+            <div class="container">
+                <div class="audit-offer-card text-center" data-reveal="zoom-in" style="max-width: 860px; margin: 0 auto;">
+                    <div class="audit-badge-pill">🔍 Free Assessment</div>
+                    <h2 class="audit-title">Not Sure Where To Start?</h2>
+                    <p class="audit-sub max-w-2xl mx-auto">
+                        "Let us review your LinkedIn presence and recommend the right service for your current growth stage."
+                    </p>
+                    <button class="btn btn-primary btn-lg btn-glow open-modal-btn" data-modal="auditModal">
+                        <span>Get Free Profile Audit</span>
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <div class="section-header text-center" data-reveal="fade-up">
+                    <span class="section-badge">FREQUENTLY ASKED QUESTIONS</span>
+                    <h2 class="section-title">Got Questions? We Have <span class="gradient-text">Answers</span></h2>
+                    <p class="section-desc max-w-2xl mx-auto">
+                        Everything you need to know about working with LINKORA Digital Studio.
+                    </p>
+                </div>
+
+                <div class="faq-accordion" data-reveal="fade-up">
+                    <!-- Q1 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What is LinkedIn profile optimization?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Profile optimization transforms your standard profile into a high-converting landing page. We craft an attention-grabbing headline, rewrite your About section with persuasive storytelling, optimize your Featured showcase, and align your profile to convert profile visitors into inbound inquiries.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How long does it take to see results?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Profile optimization creates an immediate visual and conversion improvement within 72 hours. For content strategy and ghostwriting, most clients begin seeing noticeable surges in impressions and inbound profile views within the first 30 days, with consistent leads compounding by day 60–90.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you create LinkedIn content for clients?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! In our Ghostwriting and Complete Management tiers, we handle 100% of the writing, carousel scripting, hook ideation, and formatting based on weekly or bi-weekly strategic discovery calls with you.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can I choose only one service?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely. You can start with our one-time Profile Optimization (₹999) or Content Strategy package (₹2,999/mo) and upgrade to complete ghostwriting or full management whenever you are ready.</p>
+                        </div>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Which package is right for me?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>If you just need a polished makeover, choose Profile Optimization. If you want to write your own posts with expert guidance, Content Strategy is ideal. If you want a hands-off, done-for-you growth engine that produces high-ticket leads, Complete LinkedIn Management is recommended.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Banner -->
+        <section class="final-cta-section">
+            <div class="container">
+                <div class="final-cta-card" data-reveal="fade-up">
+                    <div class="final-cta-glow"></div>
+                    <div class="final-cta-content">
+                        <span class="badge-pill">🚀 Ready To Start?</span>
+                        <h2 class="final-cta-title">Ready To Grow Your LinkedIn Presence?</h2>
+                        <p class="final-cta-desc">
+                            "Start with a simple conversation and discover what LINKORA can do for your personal brand."
+                        </p>
+                        <div class="final-cta-buttons">
+                            <button class="btn btn-primary btn-lg btn-glow open-modal-btn" data-modal="auditModal">
+                                <span>Book Free Audit</span>
+                                <i class="fa-solid fa-bolt"></i>
+                            </button>
+                            <a href="index.html#contact" class="btn btn-outline btn-lg">
+                                <span>Contact Us</span>
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-top-grid">
+                <!-- Brand Column -->
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="36" height="36" rx="10" fill="#0077B5"/>
+                                <path d="M10 26V15H14V26H10ZM12 13.5C10.62 13.5 9.5 12.38 9.5 11C9.5 9.62 10.62 8.5 12 8.5C13.38 8.5 14.5 9.62 14.5 11C14.5 12.38 13.38 13.5 12 13.5ZM17 26V15H21V16.6C21.6 15.6 22.9 14.7 24.8 14.7C28.4 14.7 29.5 17 29.5 20.3V26H25.5V20.8C25.5 19.3 25.1 18.2 23.6 18.2C22.2 18.2 21.4 19.2 21.4 20.8V26H17Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">LINKORA</span>
+                            <span class="logo-tag">STUDIO</span>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">
+                        <strong>Build Your Brand. Grow Your Influence.</strong>
+                    </p>
+                    <p class="footer-about">
+                        Premium LinkedIn Personal Branding & Inbound Lead Management Platform engineered for Founders, Executives, and B2B Consultants.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Studio</a></li>
+                        <li><a href="services.html">Services Suite</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="testimonials.html">Client Reviews</a></li>
+                        <li><a href="pricing.html">Pricing Plans</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Solutions Column -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Profile Optimization</a></li>
+                        <li><a href="services.html">Content Strategy</a></li>
+                        <li><a href="services.html">Executive Ghostwriting</a></li>
+                        <li><a href="services.html">Complete Management</a></li>
+                        <li><a href="book-audit.html">₹1 Diagnostic Scorecard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Studio HQ Column -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Studio HQ</h4>
+                    <div class="footer-contact-info">
+                        <p><strong>LINKORA Digital Studio</strong></p>
+                        <p><i class="fa-solid fa-user-astronaut"></i> <strong>Founder:</strong> Arjun Kumar</p>
+                        <p><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamil Nadu, India</p>
+                        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:hello@linkora.in">hello@linkora.in</a></p>
+                        <p><i class="fa-solid fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 LINKORA Digital Studio. All rights reserved. (Demo College Mini Project).</p>
+                <div class="footer-bottom-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#terms">Terms of Service</a>
+                    <span>•</span>
+                    <a href="#cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Book Free Audit Modal -->
+    <div class="modal-overlay" id="auditModal">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <span class="badge-pill">🎯 100% Free Strategy Session</span>
+                <h3 class="modal-title">Book Your 1:1 LinkedIn Growth Audit</h3>
+                <p class="modal-subtitle">Direct 30-minute session with Founder Arjun Kumar to evaluate your profile & inbound readiness.</p>
+            </div>
+            <form id="modalAuditForm" class="modal-form">
+                <div class="form-group">
+                    <label for="mName">Your Full Name *</label>
+                    <input type="text" id="mName" placeholder="e.g. Vikram Sharma" required>
+                </div>
+                <div class="form-group">
+                    <label for="mEmail">Business Email *</label>
+                    <input type="email" id="mEmail" placeholder="vikram@startup.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mProfile">LinkedIn Profile URL *</label>
+                    <input type="url" id="mProfile" placeholder="https://linkedin.com/in/vikramsharma" required>
+                </div>
+                <div class="form-group">
+                    <label for="mGoal">Primary Growth Goal</label>
+                    <select id="mGoal">
+                        <option value="leads">Generate High-Ticket B2B Inbound Leads</option>
+                        <option value="branding">Build Executive Thought Leadership & Authority</option>
+                        <option value="investors">Attract Investors & Strategic Partners</option>
+                        <option value="makeover">Complete Profile Overhaul & Launch</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg btn-block btn-glow">
+                    <span>Confirm Free Audit Booking</span>
+                    <i class="fa-solid fa-calendar-check"></i>
+                </button>
+            </form>
+            <div id="modalSuccess" class="form-success-alert" style="display: none;">
+                <i class="fa-solid fa-circle-check"></i>
+                <h4>Audit Booked Successfully!</h4>
+                <p>We've sent calendar invites & preparation details to your email.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
